@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GridRocked | Classic Rock • Lake Country, Georgia</title>
+  <meta name="description" content="The songs you grew up with. Played live. Played loud. Played well.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background: #1a1a1a;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+
+    /* Typography */
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #c94b4b;
+      margin-bottom: 16px;
+    }
+
+    .section-label.gold {
+      color: #d4a574;
+    }
+
+    h1, h2, h3 {
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.1;
+    }
+
+    h1 { font-size: 64px; }
+    h2 { font-size: 48px; }
+    h3 { font-size: 24px; }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 40px; }
+      h2 { font-size: 32px; }
+      h3 { font-size: 20px; }
+    }
+
+    /* Buttons */
+    .btn-primary {
+      background: #c94b4b;
+      color: #fff;
+      padding: 16px 32px;
+      border: none;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: background 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: #a93d3d;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      padding: 16px 32px;
+      border: 2px solid #fff;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.2s;
+    }
+
+    .btn-outline:hover {
+      background: #fff;
+      color: #1a1a1a;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Loading state */
+    .loading {
+      text-align: center;
+      padding: 100px 20px;
+      font-size: 18px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
