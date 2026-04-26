@@ -439,6 +439,21 @@ function Footer({ content }) {
               Facebook
             </a>
           )}
+          {content?.social_instagram && (
+            <a href={content.social_instagram} target="_blank" rel="noopener noreferrer">
+              Instagram
+            </a>
+          )}
+          {content?.social_youtube && (
+            <a href={content.social_youtube} target="_blank" rel="noopener noreferrer">
+              YouTube
+            </a>
+          )}
+          {content?.social_spotify && (
+            <a href={content.social_spotify} target="_blank" rel="noopener noreferrer">
+              Spotify
+            </a>
+          )}
           <a href="mailto:gridrockedmusic@gmail.com">
             gridrockedmusic@gmail.com
           </a>
